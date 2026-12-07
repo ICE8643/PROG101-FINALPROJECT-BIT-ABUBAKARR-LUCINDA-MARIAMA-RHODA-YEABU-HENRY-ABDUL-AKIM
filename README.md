@@ -2,36 +2,19 @@
 
 **PROG101: Principles of Programming Logic and Design | Final Group Project**
 Limkokwing University of Creative Technology, Sierra Leone | Semester 01, September 2026 to January 2027
-
-**Group:** [Group Name] | **Class:** [Class] | **Examiner:** Elijah Fullah
-
+**Group:** [GROUP 2 | **Class:** [BIT1201] | **Examiner:** JELIUS LAGGAH
 ## Team Members
-
-| Name | Student ID | Role |
-|---|---|---|
-| [Name] | [ID] | [e.g. Team leader] |
-| [Name] | [ID] | [e.g. Pseudocode] |
-| [Name] | [ID] | [e.g. Flowcharts] |
-| [Name] | [ID] | [e.g. Documentation] |
-
 ## The Problem
-
 In many rural and peri-urban communities in Sierra Leone, pregnant women and young children miss scheduled clinic visits such as antenatal checks, immunisations and growth monitoring. Community Health Workers (CHWs) record visits in paper registers, which are easily lost, hard to search, and make it difficult to see who is overdue. Missed care goes unnoticed until a patient becomes seriously ill.
-
 ## The Solution
-
 CHFT is a software **design** for a simple, offline-first tool that lets CHWs:
-
 - Register patients (pregnant women and children)
 - Record visits and services given
 - Automatically calculate the next due date
 - See which patients are overdue
 - Generate monthly summary reports per village
-
 > This project is a design only (algorithms, pseudocode, flowcharts and documentation). No working application or source code is required by the brief.
-
 ## Modules
-
 | Module | Purpose |
 |---|---|
 | Authentication | Check user identity and role (CHW or Admin) |
